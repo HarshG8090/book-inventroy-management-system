@@ -1,0 +1,84 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Wings of Fire",
+      "author": "A. P. J. Abdul Kalam",
+      "publisher": "Universities Press",
+      "publishedDate": "1999-01-01",
+      "overview": "An inspiring autobiography of Dr. A. P. J. Abdul Kalam, tracing his journey from a small town to becoming the President of India."
+    },
+    {
+      "id": 2,
+      "title": "The White Tiger",
+      "author": "Aravind Adiga",
+      "publisher": "HarperCollins",
+      "publishedDate": "2008-09-30",
+      "overview": "A darkly humorous novel exploring social mobility, class struggle, and corruption in modern India."
+    },
+    {
+      "id": 3,
+      "title": "Train to Pakistan",
+      "author": "Khushwant Singh",
+      "publisher": "Penguin India",
+      "publishedDate": "1956-01-01",
+      "overview": "A powerful story set during the Partition of India, depicting the human cost of religious and political conflict."
+    },
+    {
+      "id": 4,
+      "title": "The God of Small Things",
+      "author": "Arundhati Roy",
+      "publisher": "IndiaInk",
+      "publishedDate": "1997-04-04",
+      "overview": "A Booker Prize–winning novel that explores family, love, and social discrimination in Kerala."
+    },
+    {
+      "id": 5,
+      "title": "India 2020",
+      "author": "A. P. J. Abdul Kalam",
+      "publisher": "Penguin India",
+      "publishedDate": "1998-01-01",
+      "overview": "A visionary book outlining Dr. Kalam’s dream of transforming India into a developed nation."
+    },
+    {
+      "id": 6,
+      "title": "Ghachar Ghochar",
+      "author": "Vivek Shanbhag",
+      "publisher": "Penguin Random House India",
+      "publishedDate": "2017-03-14",
+      "overview": "A gripping psychological novella about greed, moral decay, and family dysfunction in urban India."
+    },
+    {
+      "id": 7,
+      "title": "The Inheritance of Loss",
+      "author": "Kiran Desai",
+      "publisher": "Penguin India",
+      "publishedDate": "2006-02-16",
+      "overview": "A Booker Prize–winning novel that explores migration, identity, and cultural displacement."
+    },
+    {
+      "id": 8,
+      "title": "Raavan: Enemy of Aryavarta",
+      "author": "Amish Tripathi",
+      "publisher": "Westland",
+      "publishedDate": "2019-07-01",
+      "overview": "A retelling of the Ramayana from Raavan’s perspective, blending mythology with modern storytelling."
+    },
+    {
+      "id": 9,
+      "title": "The Palace of Illusions",
+      "author": "Chitra Banerjee Divakaruni",
+      "publisher": "Picador India",
+      "publishedDate": "2008-02-12",
+      "overview": "A reimagining of the Mahabharata narrated through the eyes of Draupadi."
+    },
+    {
+      "id": 10,
+      "title": "You Can Win",
+      "author": "Shiv Khera",
+      "publisher": "Bloomsbury India",
+      "publishedDate": "1998-01-01",
+      "overview": "A motivational book focused on positive thinking, leadership, and personal success."
+    }
+  ]
+}
